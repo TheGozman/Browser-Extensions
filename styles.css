@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Noto Sans", sans-serif;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+button,
+article button {
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;
+    background-color: hsl(200, 60%, 99%);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+article button:hover {
+    background-color: hsl(3, 77%, 44%);
+    border: 2px solid hsl(3, 77%, 44%);
+    color: hsl(200, 60%, 99%);
+}
+
+body {
+    background: #EEFAFA;
+}
+
+header {
+    background-color: #FCFDFF;
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem;
+    border-radius: 1rem;
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: url(images/logo.svg);
+    background-size: cover;
+}
+
+h2 {
+    margin-left: 0.5rem;
+}
+
+.mode {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: url(images/icon-moon.svg), hsl(217, 61%, 90%);
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.mode:hover {
+    background: url(images/icon-moon.svg), hsl(0, 0%, 78%);
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+main {
+    text-align: center;
+    margin: 2rem;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.nav__button {
+    margin: 0 0.25rem;
+    border: 2px solid hsl(0, 0%, 78%);
+}
+
+.nav__button:hover {
+    color: hsl(226, 11%, 37%);
+    border: 2px solid hsl(217, 61%, 90%);
+}
+
+article {
+    background-color: #FCFDFF;
+    margin: 1rem;
+    border: 2px solid hsl(0, 0%, 78%);
+    border-radius: 1rem;
+    box-shadow: 1px 2px 10px -6px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.content {
+    display: flex;
+    padding: 1rem;
+    align-items: flex-start;
+}
+
+.content div {
+    margin-left: 1rem;
+}
+
+h3 {
+    margin-bottom: 0.5rem;
+}
+
+p {
+    line-height: 1.5rem;
+}
+
+img {
+    width: 15%;
+}
+
+.control {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+section button {
+    border: 2px solid hsl(0, 0%, 78%);
+}
+
+input {
+    -webkit-appearance: none;
+    appearance: none;
+    position: relative;
+    width: 2.4rem;
+    height: 1.2rem;
+    background-color: hsl(0, 0%, 78%);
+    transition: background 0.2s;
+    outline: none;
+    cursor: pointer;
+    border-radius: 1rem;
+}
+
+input::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    height: 1rem;
+    width: 1rem;
+    background: hsl(0, 0%, 93%);
+    transition: 0.2s;
+}
+
+input:checked {
+    background: hsl(3, 77%, 44%);
+}
+
+input:checked::after {
+    left: 70%;
+}
+
+.active {
+    background: hsl(3, 77%, 44%);
+    border: 2px solid hsl(3, 77%, 44%);
+    color: hsl(200, 60%, 99%);
+}
+
+.active:hover {
+    background: hsl(3, 71%, 56%);
+    border: 2px solid hsl(3, 71%, 56%);
+    color: hsl(200, 60%, 99%);
+}
+
+.h1Dark {
+    color: hsl(200, 60%, 99%);
+}
+
+.newMode {
+    background: url(images/icon-sun.svg), hsl(225, 23%, 24%);
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.newMode:hover {
+    background: url(images/icon-sun.svg), hsl(226, 11%, 37%);
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bodyColor {
+    background-color: hsl(227, 75%, 14%);
+}
+
+.itemsColor {
+    background-color: hsl(226, 25%, 17%);
+    color: hsl(200, 60%, 99%);
+    border: 2px solid hsl(225, 23%, 24%);
+}
+
+.articleButton {
+    background-color: hsl(226, 25%, 17%);
+    color: hsl(200, 60%, 99%);
+    border: 2px solid hsl(225, 23%, 24%);
+}
+
+.articleButton:hover {
+    background-color: hsl(3, 71%, 56%);
+    border: 2px solid hsl(3, 71%, 56%);
+}
+
+.changedButtons {
+    background-color: hsl(226, 25%, 17%);
+    color: hsl(200, 60%, 99%);
+    border: 2px solid hsl(225, 23%, 24%);
+}
+
+.changedButtons:hover {
+    background-color: hsl(225, 23%, 24%);
+    border: 2px solid hsl(225, 23%, 24%);
+    color: hsl(200, 60%, 99%);
+}
+
+.changedActive {
+    background-color: hsl(3, 71%, 56%);
+    border: 2px solid hsl(3, 71%, 56%);
+}
+
+.changedActive:hover {
+    background-color: hsl(3, 77%, 44%);
+    border: 2px solid hsl(3, 77%, 44%);
+}
+
+@media only screen and (min-width: 500px) {
+
+    body {
+        padding: 0 2rem;
+    }
+
+}
+
+@media only screen and (min-width: 700px) {
+
+    body {
+        padding: 0 4rem;
+    }
+
+}
+
+@media only screen and (min-width: 800px) {
+
+    body {
+        padding: 0 2rem;
+    }
+
+    header {
+        margin: 1rem 0 2rem 0;
+        ;
+    }
+
+    main {
+        display: flex;
+        justify-content: space-between;
+        margin: 0;
+    }
+
+    section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: auto;
+        grid-gap: 0.5rem;
+    }
+
+    article {
+        margin: 0;
+    }
+
+}
+
+@media only screen and (min-width: 1200px) {
+
+    section {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: auto;
+    }
+
+}
